@@ -13,6 +13,8 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="NLog" Version="6.0.7" />
     <PackageReference Include="SharpCompress" Version="0.44.0" />
+
+	<Content Include="WSDL\*.wsdl" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

@@ -1,4 +1,4 @@
-name: Build and Test
+name: Build, Test and Publish
 
 on:
   push:
@@ -23,7 +23,7 @@ jobs:
       run: dotnet restore
 
     - name: Build
-      run: dotnet build --no-restore
+      run: dotnet build --no-restore --configuration Release
 
     - name: Test with coverage
       run: dotnet test --collect:"XPlat Code Coverage" --settings coverlet.runsettings
@@ -41,3 +41,33 @@ jobs:
         name: coverage-report
         path: "**/TestResults/**/coverage.cobertura.xml"
         retention-days: 7
+
+    - name: Publish application
+      run: dotnet publish src/solo_mes_report.csproj --configuration Release --output ./publish --self-contained false
+
+    - name: Create deployment package
+      run: |
+        New-Item -ItemType Directory -Path ./deployment -Force
+        Copy-Item -Path ./publish/* -Destination ./deployment -Recurse
+        
+        # Check if config.ini exists in Debug directory and copy if available
+        if (Test-Path -Path ./src/bin/Debug/net8.0-windows/config.ini) {
+          Copy-Item -Path ./src/bin/Debug/net8.0-windows/config.ini -Destination ./deployment -Force
+          Write-Host "Copied config.ini from Debug directory"
+        } else {
+          Write-Host "No config.ini found in Debug directory, will be generated at runtime"
+        }
+        
+        # Ensure WSDL directory exists in deployment
+        New-Item -ItemType Directory -Path ./deployment/WSDL -Force
+        
+        # Copy WSDL files from source to ensure they are included
+        Copy-Item -Path ./src/WSDL/*.wsdl -Destination ./deployment/WSDL -Recurse -Force
+        Write-Host "Copied WSDL files to deployment directory"
+
+    - name: Upload deployment package
+      uses: actions/upload-artifact@v4
+      with:
+        name: deployment-package
+        path: ./deployment
+        retention-days: 30

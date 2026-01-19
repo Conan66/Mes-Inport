@@ -1,0 +1,25 @@
+2026-01-19 14:11:33.6191 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-19 14:11:33.6348 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-19 14:11:33.6831 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-19 14:11:33.6831 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-19 14:11:33.6831 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-19 14:11:33.6831 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-19 14:11:33.7029 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-19 14:11:33.7296 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-19 14:11:33.7296 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-19 14:11:33.7446 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-19 14:11:33.7446 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-19 14:11:33.7446 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-19 14:11:33.7446 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-19 14:11:33.7446 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-19 14:11:33.7446 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-19 14:11:33.8153 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-19 14:11:33.9204 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526

@@ -174,3 +174,5 @@ F:\AICodeFiles\solo_mes_report\solo_mes_report.Tests\obj\Debug\net8.0-windows\re
 F:\AICodeFiles\solo_mes_report\solo_mes_report.Tests\obj\Debug\net8.0-windows\solo_mes_report.Tests.pdb
 F:\AICodeFiles\solo_mes_report\solo_mes_report.Tests\obj\Debug\net8.0-windows\solo_mes_report.Tests.genruntimeconfig.cache
 F:\AICodeFiles\solo_mes_report\solo_mes_report.Tests\obj\Debug\net8.0-windows\ref\solo_mes_report.Tests.dll
+F:\AICodeFiles\solo_mes_report\solo_mes_report.tests\bin\Debug\net8.0-windows\WSDL\CIM_TO_MES_SERVER_NEW.wsdl
+F:\AICodeFiles\solo_mes_report\solo_mes_report.tests\obj\Debug\net8.0-windows\solo_mes_report.Tests.sourcelink.json

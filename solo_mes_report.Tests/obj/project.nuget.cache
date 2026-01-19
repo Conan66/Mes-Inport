@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IbzlS/SqSUI=",
+  "dgSpecHash": "QVi/nAXVxxg=",
   "success": true,
-  "projectFilePath": "F:\\AICodeFiles\\solo_mes_report\\solo_mes_report.Tests\\solo_mes_report.Tests.csproj",
+  "projectFilePath": "F:\\AICodeFiles\\solo_mes_report\\solo_mes_report.tests\\solo_mes_report.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hp\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\hp\\.nuget\\packages\\corewcf.primitives\\1.8.0\\corewcf.primitives.1.8.0.nupkg.sha512",

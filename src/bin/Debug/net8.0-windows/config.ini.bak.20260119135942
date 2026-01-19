@@ -1,0 +1,36 @@
+[FileMonitor]
+MonitorPath=F:\AICodeFiles\solo_mes_report\Files
+TempExtractPath=F:\Data\Temp
+CheckInterval=5000
+MaxConcurrentTasks=5
+DeleteProcessedFiles=False
+
+[MESServer]
+ServerUrl=http://mes-server:8080/services/CIM_TO_MES_SERVER
+Timeout=30000
+RetryCount=3
+RetryInterval=1000
+ConnectionCheckInterval=60000
+
+[Logging]
+LogPath=F:\Logs
+LogLevel=Info
+LogRetentionDays=30
+
+[DataProcessing]
+TestResultPattern=END TEST EndTest PASS
+ProductModel=BG02 B03∫Û∏«
+TestItem=∆¯√‹–‘≤‚ ‘
+[WSDL]
+TestWSDLPath=
+ProductionWSDLPath=F:\AICodeFiles\solo_mes_report\src\WSDL\CIM_TO_MES_SERVER_NEW.wsdl
+UseProduction=True
+[Business]
+PlantNo=5502
+LineNo=Inel
+Station=∆¯√‹≤‚ ‘
+CreateUser=Operator
+MachineType=SuperProTest5000
+MachineNo=
+WorkTimeFormat=yyyy/MM/dd HH:mm:ss
+TaskIdPrefix=MES_

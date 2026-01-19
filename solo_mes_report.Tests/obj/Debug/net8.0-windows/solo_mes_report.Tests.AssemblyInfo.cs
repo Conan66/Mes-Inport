@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("solo_mes_report.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4482038ce6325b424e7a08d7ebdacb68a1a96f9a")]
 [assembly: System.Reflection.AssemblyProductAttribute("solo_mes_report.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("solo_mes_report.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

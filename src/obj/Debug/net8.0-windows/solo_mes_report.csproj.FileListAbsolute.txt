@@ -86,3 +86,5 @@ F:\AICodeFiles\solo_mes_report\src\bin\Debug\net8.0-windows\runtimes\osx\lib\net
 F:\AICodeFiles\solo_mes_report\src\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
 F:\AICodeFiles\solo_mes_report\src\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
 f:\AICodeFiles\solo_mes_report\src\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+F:\AICodeFiles\solo_mes_report\src\obj\Debug\net8.0-windows\solo_mes_report.sourcelink.json
+F:\AICodeFiles\solo_mes_report\src\bin\Debug\net8.0-windows\WSDL\CIM_TO_MES_SERVER_NEW.wsdl

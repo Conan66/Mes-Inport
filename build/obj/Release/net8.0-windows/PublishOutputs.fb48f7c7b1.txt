@@ -1,0 +1,7 @@
+F:\AICodeFiles\solo_mes_report\delivery\solo_mes_report.exe
+F:\AICodeFiles\solo_mes_report\delivery\solo_mes_report.dll
+F:\AICodeFiles\solo_mes_report\delivery\solo_mes_report.deps.json
+F:\AICodeFiles\solo_mes_report\delivery\solo_mes_report.runtimeconfig.json
+F:\AICodeFiles\solo_mes_report\delivery\solo_mes_report.pdb
+F:\AICodeFiles\solo_mes_report\delivery\NLog.dll
+F:\AICodeFiles\solo_mes_report\delivery\SharpCompress.dll

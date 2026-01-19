@@ -1,0 +1,21 @@
+[FileMonitor]
+MonitorPath=F:\Data\TestResults
+TempExtractPath=F:\Data\Temp
+CheckInterval=5000
+MaxConcurrentTasks=5
+DeleteProcessedFiles=false
+
+[MESServer]
+ServerUrl=http://mes-server:8080/services/CIM_TO_MES_SERVER
+Timeout=30000
+RetryCount=3
+RetryInterval=1000
+ConnectionCheckInterval=60000
+
+[Logging]
+LogPath=F:\Logs
+LogLevel=Info
+LogRetentionDays=30
+
+[DataProcessing]
+TestResultPattern=END TEST EndTest PASS

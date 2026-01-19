@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "0bDEf1RgqeI=",
+  "success": true,
+  "projectFilePath": "F:\\AICodeFiles\\solo_mes_report\\solo_mes_report.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hp\\.nuget\\packages\\nlog\\6.0.7\\nlog.6.0.7.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\sharpcompress\\0.44.0\\sharpcompress.0.44.0.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

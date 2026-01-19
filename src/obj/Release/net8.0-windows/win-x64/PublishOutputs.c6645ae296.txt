@@ -1,0 +1,7 @@
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\solo_mes_report.exe
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\solo_mes_report.dll
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\solo_mes_report.deps.json
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\solo_mes_report.runtimeconfig.json
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\solo_mes_report.pdb
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\NLog.dll
+F:\AICodeFiles\solo_mes_report\src\bin\Release\net8.0-windows\win-x64\publish\SharpCompress.dll

@@ -1,0 +1,441 @@
+2026-01-16 14:15:56.6917 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:15:56.7036 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:15:56.7396 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:15:56.7396 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:15:56.7517 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 14:15:56.7517 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:15:56.7517 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:15:56.7517 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:15:56.7517 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:15:56.7517 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:15:56.7680 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 14:15:56.8234 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 14:15:56.9442 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 14:15:56.9737 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 14:30:51.2906 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:30:51.3027 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:30:51.3221 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:30:51.3221 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:30:51.3457 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 14:30:51.3457 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:30:51.3457 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:30:51.3457 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:30:51.3457 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:30:51.3457 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:30:51.3598 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 14:30:51.3925 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 14:30:51.4688 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 14:30:51.5233 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 14:31:22.6706 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:31:22.6851 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 14:31:22.7088 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:31:22.7088 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:31:22.7349 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 14:31:22.7349 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 14:31:22.7349 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 14:31:22.7917 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 15:31:53.4418 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:31:53.4542 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:31:53.4886 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:31:53.4886 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:31:53.5233 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:31:53.5317 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:31:53.5317 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:31:53.5317 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 15:31:53.5618 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 15:31:53.6177 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 15:31:53.6578 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in f:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 15:34:35.4726 | INFO | solo_mes_report.Logging.LogManager | Test info message - should be logged after level change 
+2026-01-16 15:34:35.5264 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:34:35.5385 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:34:35.5646 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:34:35.5646 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:34:35.5646 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:34:35.5646 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:34:35.5947 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:34:35.5947 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:34:35.6366 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 15:44:26.4477 | INFO | solo_mes_report.Logging.LogManager | Test info message - should be logged after level change 
+2026-01-16 15:44:26.5074 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:44:26.5183 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:44:26.5469 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:44:26.5469 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:44:26.5469 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:44:26.5469 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:44:26.5469 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:44:26.5469 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:44:26.5761 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 15:44:26.5761 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:44:26.5846 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:44:26.5846 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:44:26.5846 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:44:26.5846 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:44:26.5846 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:44:26.5846 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:44:26.5846 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 15:44:26.6144 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 15:44:26.6579 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 15:47:47.0434 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:47:47.0558 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:47:47.0816 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:47:47.0816 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:47:47.0999 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:47:47.0999 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:47:47.1098 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 15:47:47.1098 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 15:47:47.1098 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:47:47.1098 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:47:47.1098 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 15:47:47.1098 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 15:47:47.1274 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 15:47:47.1274 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 15:47:47.1685 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 15:47:47.2104 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in f:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:07:40.5775 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:07:40.5956 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:07:40.6365 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:07:40.6365 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:07:40.6431 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:07:40.6431 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:07:40.6431 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:07:40.6588 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:07:40.6588 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:07:40.6874 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:07:40.7048 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:07:40.7048 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:07:40.7048 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:07:40.7048 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:07:40.7048 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:07:40.7048 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:07:40.7735 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in f:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:17:04.8428 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:17:04.8663 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:17:04.9070 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:17:04.9070 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:17:04.9418 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:17:04.9727 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:17:04.9727 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:17:04.9923 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:17:05.0193 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:17:05.0193 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:17:05.0322 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:17:05.0322 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:17:05.0322 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:17:05.0322 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:17:05.0322 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:17:05.0322 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:17:05.0322 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:17:05.1128 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:17:05.2031 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:17:05.8196 | INFO | solo_mes_report.Logging.LogManager | Test info message 
+2026-01-16 16:17:05.8196 | WARN | solo_mes_report.Logging.LogManager | Test warning message 
+2026-01-16 16:17:05.8196 | ERROR | solo_mes_report.Logging.LogManager | Test error message 
+2026-01-16 16:17:05.8196 | FATAL | solo_mes_report.Logging.LogManager | Test fatal message 
+2026-01-16 16:17:05.8278 | INFO | solo_mes_report.Logging.LogManager | Test info message 
+2026-01-16 16:17:05.8278 | WARN | solo_mes_report.Logging.LogManager | Test warning message 
+2026-01-16 16:17:05.8278 | ERROR | solo_mes_report.Logging.LogManager | Test error message 
+2026-01-16 16:17:05.8278 | FATAL | solo_mes_report.Logging.LogManager | Test fatal message 
+2026-01-16 16:21:03.9409 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:21:03.9567 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:21:03.9915 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:03.9915 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0178 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:04.0178 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0178 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:04.0178 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0437 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:04.0437 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0437 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:21:04.0698 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:21:04.0698 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:21:04.0814 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:04.0814 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0814 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:04.0814 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0814 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:21:04.0814 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:21:04.0814 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:21:04.1073 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:21:04.1924 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:37:44.7861 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:37:44.8032 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:37:44.8424 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:37:44.8618 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:37:44.8825 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:37:44.8825 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:37:44.8825 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:37:44.9081 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:37:44.9081 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:37:44.9081 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:37:44.9081 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:37:44.9218 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:37:44.9218 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:37:44.9218 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:37:44.9218 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:37:44.9664 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:37:44.9815 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:37:45.0549 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:38:17.0340 | INFO | solo_mes_report.Logging.LogManager | Test info message - should be logged after level change 
+2026-01-16 16:38:17.1184 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:38:17.1860 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:38:17.2042 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:38:17.2042 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:38:17.2042 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:38:17.2042 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:38:17.2278 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:38:17.2387 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:38:17.2387 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:38:17.2555 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:38:17.2555 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:38:17.2555 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:38:17.2555 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:38:17.2555 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:38:17.2555 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:38:17.3225 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:39:41.1625 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:39:41.1801 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:39:41.2218 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.2218 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:39:41.2427 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.2427 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:39:41.2427 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.2427 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:39:41.2699 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.2699 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:39:41.2969 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:39:41.2969 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:39:41.2969 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:39:41.2969 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.3132 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:39:41.3132 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.3132 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:39:41.3132 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:39:41.3132 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:39:41.3918 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:39:41.4510 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:42:04.8862 | INFO | solo_mes_report.Logging.LogManager | Test info message - should be logged after level change 
+2026-01-16 16:42:04.9428 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:42:04.9984 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:42:04.9984 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:42:05.0186 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:42:05.0364 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:42:05.0364 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:42:05.0364 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:42:05.0581 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:42:05.0649 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:42:05.0649 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:42:05.0649 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:42:05.0649 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:42:05.0649 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:42:05.0649 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:42:05.0649 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:42:05.1815 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:42:05.2564 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:43:07.5607 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:43:07.5757 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:43:07.6036 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:43:07.6182 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.6182 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.6394 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.6394 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.6394 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.6394 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.6578 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.6578 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.6914 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:43:07.6914 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:43:07.7140 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.7140 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.7140 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.7140 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.7140 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:43:07.7140 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:43:07.7220 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:44:07.4452 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:44:07.4747 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:44:07.4937 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:07.4937 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:07.5014 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:44:07.5014 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:07.5014 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:07.5321 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:07.5321 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:07.5743 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:44:07.5800 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:44:07.5950 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:07.5950 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:07.5950 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:07.5950 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:07.5950 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:07.5950 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:07.6277 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:44:58.3146 | FATAL | solo_mes_report.Logging.LogManager | Test fatal message - should be logged after level change 
+2026-01-16 16:44:58.3484 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:44:58.4099 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:58.4099 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:58.4307 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:58.4307 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:58.4421 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:44:58.4421 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:44:58.4642 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:58.4702 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:44:58.4919 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:44:58.5051 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:44:58.5177 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:58.5177 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:58.5177 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:58.5177 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:58.5177 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:44:58.5177 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:44:58.5551 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526
+2026-01-16 16:53:05.1217 | FATAL | solo_mes_report.Logging.LogManager | Test fatal message - should be logged after level change 
+2026-01-16 16:53:05.1551 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:53:05.1664 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:53:05.2104 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2104 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.2294 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2294 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.2294 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2294 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.2419 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\non_existent_file.7z 
+2026-01-16 16:53:05.2419 | ERROR | solo_mes_report.Logging.LogManager | 设备过站验证失败：MES连接失败 
+2026-01-16 16:53:05.2501 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2501 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.2673 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: non_existent_file.7z 
+2026-01-16 16:53:05.2673 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_file.txt 
+2026-01-16 16:53:05.2913 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2990 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.2990 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2990 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.2990 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已启动，监控目录: C:\Users\hp\AppData\Local\Temp\ 
+2026-01-16 16:53:05.2990 | INFO | solo_mes_report.Logging.LogManager | [OVERVIEW] 文件监控已停止 
+2026-01-16 16:53:05.3496 | ERROR | solo_mes_report.Logging.LogManager | 无效的文件路径或文件类型: C:\Users\hp\AppData\Local\Temp\test_integration.txt 
+2026-01-16 16:53:05.3624 | ERROR | solo_mes_report.Logging.LogManager | JSON解析错误：Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9. Newtonsoft.Json.JsonReaderException: Invalid character after parsing property name. Expected ':' but got: j. Path '', line 1, position 9.
+   at Newtonsoft.Json.JsonTextReader.ParseProperty()
+   at Newtonsoft.Json.JsonTextReader.ParseObject()
+   at Newtonsoft.Json.JsonTextReader.Read()
+   at Newtonsoft.Json.Linq.JContainer.ReadTokenFrom(JsonReader reader, JsonLoadSettings options)
+   at Newtonsoft.Json.Linq.JObject.Load(JsonReader reader, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json, JsonLoadSettings settings)
+   at Newtonsoft.Json.Linq.JObject.Parse(String json)
+   at solo_mes_report.MesCommunication.MesClient.SendRequestAsync(String operation, String jsonData) in F:\AICodeFiles\solo_mes_report\src\MesCommunication\MesClient.cs:line 526

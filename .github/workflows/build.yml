@@ -20,13 +20,13 @@ jobs:
         dotnet-version: 8.0.x
 
     - name: Restore dependencies
-      run: dotnet restore
+      run: dotnet restore src/solo_mes_report.csproj
 
     - name: Build
-      run: dotnet build --no-restore --configuration Release
+      run: dotnet build src/solo_mes_report.csproj --no-restore --configuration Release
 
     - name: Test with coverage
-      run: dotnet test --collect:"XPlat Code Coverage" --settings coverlet.runsettings
+      run: dotnet test src/solo_mes_report.csproj --collect:"XPlat Code Coverage" --settings coverlet.runsettings
 
     - name: Publish test results
       uses: actions/upload-artifact@v4
